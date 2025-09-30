@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigitalFrame</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="./src/style.css">
+
+  </head>
+  <body class="darkmode">
+    <div id="inputs" class="container">
+      <div class="row">
+        <h3 class="col-sm">URL</h3>
+        <input type="text" id="urlInput" class="col-sm darkinput">
+      </div>
+      <div class="row">
+        <h3 class="col-sm">Kép szélessége</h3>
+        <input class="col-sm" type="number" id="widthInput">
+      </div>
+      <div class="row">
+        <h3 class="col-sm">Képkeret vastagsága</h3>
+        <input class="col-sm" type="number" id="borderWidthInput"></div>
+      <div class="row">
+        <h3 class="col-sm">Képkeret színe</h3>
+        <input class="col-sm" type="color" id="borderColorInput"></div>
+      <div class="row">
+        <button class="col-sm" id="mehetButton">Mehet</button>
+      </div>
+    
+    <div id="pictureDiv" class="row">
+      <img src="./public/O89vfci.jpeg" alt="Picture" id="picture" >
+    </div>
+    </div>
+    <footer class="container">
+      <div class="row">
+
+        <p class="col-sm">Szücs Péter</p>
+        <button class="col-sm-2" id="darkModeButton">DarkMode</button>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
